@@ -24,6 +24,5 @@ npm start
 
 ## Related Projects
 - `iskan-drama` (3003) - Streaming SPA
-- `auto-clipper-v2` (3000) - Video processing pipeline
 - `iskan-portfolio` (3004) - Portfolio showcase
 - `iskan-portal` (3005) - Status dashboard
