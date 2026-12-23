@@ -1,28 +1,25 @@
-# iskan-portal - Dashboard Status
+# iskan-portal
 
-Dashboard monitoring real-time untuk mengawasi kesehatan layanan.
+Dashboard monitoring status layanan real-time.
 
-## Tech Stack
-- **Port**: 3005
-- **Frontend**: Express static (minimal UI)
-- **Backend**: Node.js/Express
-- **Framework**: WebJS (zero-dep HTTP server)
+## Tech
+- Node.js / Express static
+- Port default: 3005
 
-## Quick Start
+## Isi
+- `server.js` — server
+- `public/` — UI
+- `data/` — data status
+- `DESIGN.md` — catatan desain
 
+## Cara Pakai
 ```bash
 npm install
 npm start
-# Server runs on http://localhost:3005
+# http://localhost:3005
 ```
 
-## Features
+## Fitur
 - Real-time service health check
 - Minimal dark-mode UI
-- Zero external dependencies (Express-based)
-- No build tools (plain JS)
-
-## Related Projects
-- `iskan-drama` (3003) - Streaming SPA
-- `iskan-portfolio` (3004) - Portfolio showcase
-- `iskan-portal` (3005) - Status dashboard
+- Zero external frontend deps
